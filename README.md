@@ -1,4 +1,4 @@
-# Frontendutveckling-i-React-TypeScript
+# React Beställningswidget för KronoX
 Detta repository fungerar som teknisk dokumentation och portfolio för mitt arbete under LIA 2, där jag utvecklade en beställningswidget i React och TypeScript för KronoX. Projektet utvecklades inom en privat företagsmiljö, därför publiceras inte källkoden här.
 
 # Projektöversikt
