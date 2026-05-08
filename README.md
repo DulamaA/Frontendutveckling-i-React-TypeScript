@@ -116,17 +116,36 @@ Jag implementerade även grundläggande accessibility-stöd:
 - bättre tabbning mellan formulärfält
 
 # Screenshots
-Mina beställningar
-Kommer
 
-Skapa ny beställning
-Kommer
+## Figma design
 
-Passmodal
-Kommer
+![Figma design](screenshots/FigmaPrototyp.jpg)
 
-Konferensbeställning
-Kommer
+## Mina beställningar
+
+![Mina beställningar](screenshots/bestallningar.jpg)
+
+## Skapa ny beställning
+
+![Ny beställning](screenshots/NyBestallning.jpg)
+
+## Passmodal
+
+![Passmodal](screenshots/PassModal.jpg)
+
+## Konferensmodal
+
+![Konferens](screenshots/KonferensModal.jpg)
+
+## Redigera pass
+
+![Redigera](screenshots/RedigeraPass.jpg)
+
+## Information sida
+![Information sida](screenshots/InformationRedigera.jpg)
+
+## Resurs Träd
+![Resurs träd](screenshots/ResursTrad.jpg)
 
 # Vad jag lärde mig
 
